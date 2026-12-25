@@ -1,0 +1,17 @@
+{
+  "name": "iojeet",
+  "owner": {
+    "name": "Jeet Bhanushali",
+    "url": "https://iojeet.com"
+  },
+  "plugins": [
+    {
+      "name": "openaeo",
+      "source": "./",
+      "description": "See why AI recommends your competitors instead of you, then get the pages to build and the emails to send."
+    }
+  ],
+  "metadata": {
+    "description": "Free SEO and AI search skills by Jeet Bhanushali (@iojeet)."
+  }
+}
